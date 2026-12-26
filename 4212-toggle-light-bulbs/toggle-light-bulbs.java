@@ -1,0 +1,17 @@
+class Solution {
+    public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+        boolean state[] = new boolean[101];
+        List<Integer> Sol = new ArrayList<>();
+        for(int i: bulbs){
+            state[i] = !state[i];
+        }
+
+        for (int i = 1; i <= 100; i++) {
+            if (state[i]) {
+                Sol.add(i);
+            }
+        }
+
+        return Sol;
+    }
+}
